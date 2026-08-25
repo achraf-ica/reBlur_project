@@ -118,7 +118,12 @@ When potentially unsafe content is detected, reBlur can generate an alert contai
                           └──────────┬─────────┘
                                      │
                                      ▼
-                             Android Dashboard🔬 Analysis Pipeline
+                             Android Dashboard
+---
+
+
+
+# 🔬 Analysis Pipeline
 
 A frame goes through several stages before a final risk level is produced.
 
@@ -166,7 +171,10 @@ A frame goes through several stages before a final risk level is produced.
                                           │
                                           ▼
                                        Alert
-🧠 Machine Learning Components
+# 🧠 Machine Learning Components
+
+```text
+
 NudeNet
 
 NudeNet is used to detect anatomical regions associated with potentially explicit content.
@@ -206,24 +214,4 @@ Skin-region analysis provides another visual signal.
 It is not treated as a standalone NSFW classifier.
 
 Instead, its output contributes to the overall visual score alongside the other models.
-
-🧮 Score Fusion
-
-The system combines the different model outputs into a unified visual score.
-
-NudeNet Score
-      │
-      ├──────────────┐
-      │              │
-Marqo Probability   │
-      │              │
-      ├──────────────┤
-      │              │
-Skin Score ──────────┘
-             │
-             ▼
-      Visual Fusion
-             │
-             ▼
-       Visual Score
 
